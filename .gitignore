@@ -1,0 +1,28 @@
+# Secrets & local environment files (NEVER commit .env!)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# Local SQLite database files
+data/*.db
+data/*.db-journal
+data/*.sqlite*
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
